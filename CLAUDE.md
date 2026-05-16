@@ -21,6 +21,12 @@ python3 generate_defense.py
 python3 generate_evidence_opinion.py
 ```
 
+## Feedback and Instruction Updates
+
+- When the user corrects you or gives you a new process requirement, actively assess whether the correction or requirement should be summarized into this `CLAUDE.md` file so the same mistake is less likely to happen in future sessions.
+- If the correction reflects a reusable project preference, workflow rule, formatting rule, citation rule, or recurring quality issue, update `CLAUDE.md` unless the user clearly intends the instruction to apply only to the current task.
+- When making such an update, keep it concise and place it in the most relevant section rather than duplicating the full conversation.
+
 ## Document Generation Conventions
 
 - **Formatting reference**: Always analyze existing `.docx` templates in `data/` (paragraph alignment, font sizes, indentation, line spacing) before generating new documents. Use `python-docx` to inspect `Document.paragraphs[].paragraph_format` and `runs[].font` properties.
